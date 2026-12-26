@@ -1,20 +1,29 @@
-<img src="Assets/banner.webp" alt="Gazash17 banner" width="100%" />
+<img src="Assets/banner-robin.webp" alt="Gazash17 banner with Robin" width="100%" />
 
-## About Me
-
-<p align="center">
-  <img src="Assets/card.gif" alt="Gaza Al Aqsho profile card" width="100%" />
-</p>
+<h1 align="center">Hi, I'm Gaza 👋</h1>
 
 <p align="center">
   Informatics student from Jepara, Indonesia — learning technology, AI, and programming, one step at a time.
 </p>
 
-<p align="center">
-  <strong>Currently exploring:</strong> AI · Web Development · Programming
-  <br />
-  <strong>Interests:</strong> Technology · Games · Music
-</p>
+<img align="right" width="340" src="Assets/robin.webp" alt="Robin" />
+
+### About Me
+
+- 🎓 Informatics student
+- 🌱 Currently learning **AI & web development**
+- 💻 Interested in technology and programming
+- 🎮 I like games and listening to music
+- 📍 Based in Jepara, Indonesia
+- ♪ Coding with Robin by my side
+
+### Currently Exploring
+
+![AI](https://img.shields.io/badge/AI-4F46E5?style=for-the-badge)
+![Web Development](https://img.shields.io/badge/Web_Development-2563EB?style=for-the-badge)
+![Programming](https://img.shields.io/badge/Programming-7C3AED?style=for-the-badge)
+
+<br clear="both" />
 
 ## ⌨️ Monkeytype
 
