@@ -42,8 +42,12 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Gazash17&show_icons=true&theme=tokyonight&hide_border=true" alt="Gazash17 GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gazash17&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Gazash17&theme=tokyonight" alt="Gazash17 GitHub stats" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Gazash17&theme=tokyonight" alt="Repos per language" />
+  <img src="https://streak-stats.demolab.com/?user=Gazash17&theme=tokyonight&hide_border=true" alt="Contribution streak" />
 </p>
 
 ## ⌨️ Monkeytype
