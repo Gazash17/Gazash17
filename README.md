@@ -1,8 +1,12 @@
-<img src="Assets/banner-robin-v2.webp" alt="Gazash17 banner with Robin" width="100%" />
+<img src="Assets/banner-robin-v3.webp" alt="Robin banner" width="100%" />
 
 ## About Me
 
 <img align="right" width="340" src="Assets/robin.webp" alt="Robin" />
+
+### Hello, I'm Gazash17
+
+**Gaza Al Aqsho** · Informatics Student
 
 - 🎓 Informatics student
 - 🌱 Currently learning **AI & web development**
