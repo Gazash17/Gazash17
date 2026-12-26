@@ -1,4 +1,4 @@
-<img src="Assets/banner-robin-v3.webp" alt="Robin banner" width="100%" />
+<img src="Assets/banner-robin-v4.webp" alt="Robin banner" width="100%" />
 
 ## About Me
 
