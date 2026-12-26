@@ -1,20 +1,13 @@
-<img src="Assets/banner-robin.webp" alt="Gazash17 banner with Robin" width="100%" />
+<img src="Assets/banner-robin-v2.webp" alt="Gazash17 banner with Robin" width="100%" />
 
-<h1 align="center">Hi, I'm Gaza 👋</h1>
-
-<p align="center">
-  Informatics student from Jepara, Indonesia — learning technology, AI, and programming, one step at a time.
-</p>
+## About Me
 
 <img align="right" width="340" src="Assets/robin.webp" alt="Robin" />
-
-### About Me
 
 - 🎓 Informatics student
 - 🌱 Currently learning **AI & web development**
 - 💻 Interested in technology and programming
 - 🎮 I like games and listening to music
-- 📍 Based in Jepara, Indonesia
 - ♪ Coding with Robin by my side
 
 ### Currently Exploring
